@@ -8,7 +8,7 @@ when a version is published.
 
 | | |
 |---|---|
-| Source | <http://purl.obolibrary.org/obo/pato/pato-base.owl> |
+| Source | <https://purl.obolibrary.org/obo/pato/pato-base.owl> |
 | Ontology IRI | `http://purl.obolibrary.org/obo/pato.owl` |
 | Licence | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 

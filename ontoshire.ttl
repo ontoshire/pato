@@ -5,7 +5,7 @@
 # it unchanged at publish time. Nothing here is a fork, and nothing here is
 # maintained by Ontoshire.
 #
-# Source:  http://purl.obolibrary.org/obo/pato/pato-base.owl
+# Source:  https://purl.obolibrary.org/obo/pato/pato-base.owl
 # Licence: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
 
 @prefix dcat:    <http://www.w3.org/ns/dcat#> .
@@ -18,4 +18,4 @@
     dcterms:title "PATO — Phenotype And Trait Ontology (base)" ;
     dcterms:identifier <http://purl.obolibrary.org/obo/pato.owl> ;
     dcterms:license <https://creativecommons.org/licenses/by/3.0/> ;
-    dcat:distribution [ dcat:downloadURL <http://purl.obolibrary.org/obo/pato/pato-base.owl> ] .
+    dcat:distribution [ dcat:downloadURL <https://purl.obolibrary.org/obo/pato/pato-base.owl> ] .
